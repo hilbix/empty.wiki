@@ -4,9 +4,7 @@ If you have any ideas, create an issue or pull request.  Thanks.
 
 It is good practice to start your `git` repository empty.  This way, all commits have a parent, and all branches have a common parent.  This way it is easy to move things between branches and so on.
 
-Quite often you have more than one single thing in a repository.  Like here on GitHub, you have a `gh-pages` branch in parallel to your source code branch.  But what if you want to synchronize parts between them?
-
-This works well, however the output of some tools (like `git log --graph --oneline --decorate --all`) looks quite confusing when you have more than one branch with no parent.
+Quite often you have more than one single thing in a repository.  Like here on GitHub, you have a `gh-pages` branch in parallel to your source code branch.  This works well, however the output of some tools (like `git log --graph --oneline --decorate --all`) looks quite confusing when you have more than one branch with no parent.
 
 This repository tries to give you several variants of the "empty" repository to start with.  Just choose the right `$VARIANT` and then follow something like following recipe:
 
