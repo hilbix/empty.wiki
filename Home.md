@@ -24,6 +24,7 @@ Empties:
 - `master`: Date 0.  Empty author.  Empty committer.  Empty message.  Empty tree.
 - `empty`: Message "empty"
 - `root`: Message "root"
+- `rc`: Message "root commit"
 - `er`: Message "empty root"
 - `erc`: Message "empty root commit"
 
