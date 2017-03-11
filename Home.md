@@ -50,3 +50,7 @@ done
 - This then was adapted accordingly.
 - The SHA was taken from `git write-tree`.
 - The objects were manually verified with something like `git cat-file -p gitignore`
+
+# Remarks
+
+Can we get this into git like `git branch --empty variant [--message "message"] BRANCH` or similar?  Variant names need not be compatible to this here, of course!
