@@ -18,8 +18,10 @@ git commit --amend --reset-author
 
 Variants:
 
-- `master`: my/your variant.  Correct this with `git commit --amend --reset-author` to your variant after forking it for your own purpose.
-- `root`: no author, start at epoch, message "root"
-- `er`: no author, start at epoch, message "empty root"
-- `erc`: no author, start at epoch, message "empty root commit"
-- `empty`: no author, start at epoch, message "empty"
+- `master`: Date 0.  Empty author.  Empty committer.  Empty message.  Empty tree.
+- `empty`: As before, message "empty"
+- `root`: As before, message "root"
+- `er`: As before, message "empty root"
+- `erc`: As before, message "empty root commit"
+
+Any questions?
