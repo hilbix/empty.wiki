@@ -1,6 +1,6 @@
 If you have any ideas, create an issue or pull request.  Thanks.
 
-# Why
+# WTF why?
 
 It is good practice to start your `git` repository empty.  This way, all commits have a parent, and all branches have a common parent.  This way it is easy to move things between branches and so on.
 
