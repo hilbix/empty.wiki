@@ -15,9 +15,11 @@ git init newrepo
 cd newrepo
 git fetch https://github.com/hilbix/empty.git $VARIANT
 git reset FETCH_HEAD
-git commit --amend --reset-author
+git commit --amend --reset-author --allow-empty --reuse-message=HEAD
 git branch empty
 ```
+
+- Please note that the `commit --amend` fails if `VARIANT` is `` (not given), `master` or `gitignore`, because an empty message is not supported there.  You will see `Aborting commit due to empty commit message.` instead.  This is not a bug on this repository.
 
 Empties:
 
