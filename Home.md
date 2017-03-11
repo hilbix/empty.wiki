@@ -6,7 +6,7 @@ It is good practice to start your `git` repository empty.  This way, all real co
 
 Quite often you have more than one single thing in a repository.  Like here on GitHub, you can have a `gh-pages` branch in parallel to your source code branch.  This works well, however the output of some tools (like `git log --graph --oneline --decorate --all`) looks quite confusing when you have more than one branch with no common parent.
 
-This repository tries to give you several variants of the "empty" repository to start with.  Just choose the right `$VARIANT` and then follow something like following recipe:
+This repository tries to give you several variants of the "empty" repository to start with.  Just choose the right `$VARIANT` (branch name) and then follow something like following recipe:
 
 ```
 git init newrepo
@@ -35,6 +35,17 @@ Not so empty:
 - `eg`: Empty `.gitignore` file, Message "empty .gitignore"
 - `gr`: Empty `.gitignore` file, Message "root"
 - `grc`: Empty `.gitignore` file, Message "root commit"
+
+## Other uses
+
+You want to rebase your project onto an empty commit:
+
+```
+git fetch https://github.com/hilbix/empty.git $VARIANT
+git rebase --onto FETCH_HEAD --root
+```
+
+- Use `git rebase --onto FETCH_HEAD --keep-empty --preserve-merges --root` if you want to keep everything.  However this does not play very well with empty authors which are used in `empty.git`.  As `rebase` may have many sideffects, it probably is best to not use `--keep-empty`.  Instead conserve your previous TIP until you are sure, all important commit messages are still there and the new history looks good.
 
 ## How was this done?
 
