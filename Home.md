@@ -2,9 +2,9 @@ If you have any ideas, create an issue or pull request.  Thanks.
 
 # WTF why?
 
-It is good practice to start your `git` repository empty.  This way, all commits have a parent, and all branches have a common parent.  This way it is easy to move things between branches and so on.
+It is good practice to start your `git` repository empty.  This way, all real commits get a parent commit, and all branches can share a common (empty) parent commit.
 
-Quite often you have more than one single thing in a repository.  Like here on GitHub, you have a `gh-pages` branch in parallel to your source code branch.  This works well, however the output of some tools (like `git log --graph --oneline --decorate --all`) looks quite confusing when you have more than one branch with no parent.
+Quite often you have more than one single thing in a repository.  Like here on GitHub, you can have a `gh-pages` branch in parallel to your source code branch.  This works well, however the output of some tools (like `git log --graph --oneline --decorate --all`) looks quite confusing when you have more than one branch with no common parent.
 
 This repository tries to give you several variants of the "empty" repository to start with.  Just choose the right `$VARIANT` and then follow something like following recipe:
 
@@ -17,7 +17,7 @@ git commit --amend --reset-author --allow-empty --reuse-message=HEAD
 git branch empty
 ```
 
-- Please note that the `commit --amend` fails if `VARIANT` is `` (not given), `master` or `gitignore`, because an empty message is not supported there.  You will see `Aborting commit due to empty commit message.` instead.  This is not a bug on this repository.
+- Please note that the `commit --amend` fails if `VARIANT` is `` (not given), `master` or `gitignore`, because an empty message is only supported on plumbing.  You will see `Aborting commit due to empty commit message.` instead.  This is not a bug of this repository.
 
 Empties:
 
