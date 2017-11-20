@@ -17,7 +17,7 @@ git commit --amend --reset-author --allow-empty --reuse-message=HEAD
 git branch empty
 ```
 
-- Please note that the `commit --amend` fails if `VARIANT` is `` (not given), `master` or `gitignore`, because an empty message is only supported on plumbing.  You will see `Aborting commit due to empty commit message.` instead.  This is not a bug of this repository.
+- Please note that the `commit --amend` fails if `VARIANT` is `` ``  (not given), `master` or `gitignore`, because an empty message is only supported on plumbing.  You will see `Aborting commit due to empty commit message.` instead.  This is not a bug of this repository.
 
 Empties:
 
