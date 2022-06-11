@@ -83,9 +83,17 @@ $
 
 I am not decided if this is good or bad.  However this is no fault of this documentation at all.
 
-Just use an old `git` version to archive this again.  Sorry, but I do not know which one.
+> Just use an old `git` version to archive this again.  Sorry, but I do not know which one.
 
-Also, perhaps, there still is some way to create a commit with some very low level plumbing commands.
-In that case we, perhaps, can get even rid of the redundant `author` and `committer` lines.
+Looking after this I found a way to create a truly empty empty git commit:
 
-Perhaps we can even get rid of some of the linefeeds at the end.  To archive a truly empty commit.
+    git hash-object -t commit --stdin -w <<<$'tree 4b825dc642cb6eb9a060e54bf8d69288fbee4904\n'
+
+> This leads to a bug at above lines:
+>
+> Shell redirection `<<<''` does add a `$'\n'` to the input argument, hence we see the two LFs above.
+>
+> Which actually is a bug as this could have been left away.
+
+Anyway, it is as it is, so I leave it as-is.  Note that there is not much of a problem,
+as it is the tree which is important for the commit, everything else just is decoration.
