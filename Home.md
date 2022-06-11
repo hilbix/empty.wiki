@@ -65,3 +65,27 @@ done
 # Remarks
 
 Can we get this into git like `git branch --empty variant [--message "message"] BRANCH` or similar?  Variant names need not be compatible to this here, of course!
+
+## Update 2022-06-11
+
+Today I learned, that `git commit-tree` of git 2.30.2 no more allows empty names as shown above.
+So the documentation above no more works to get following:
+
+```
+$ git cat-file -p HEAD
+tree 4b825dc642cb6eb9a060e54bf8d69288fbee4904
+author  <> 0 +0000
+committer  <> 0 +0000
+
+
+$
+```
+
+I am not decided if this is good or bad.  However this is no fault of this documentation at all.
+
+Just use an old `git` version to archive this again.  Sorry, but I do not know which one.
+
+Also, perhaps, there still is some way to create a commit with some very low level plumbing commands.
+In that case we, perhaps, can get even rid of the redundant `author` and `committer` lines.
+
+Perhaps we can even get rid of some of the linefeeds at the end.  To archive a truly empty commit.
